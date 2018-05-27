@@ -10,8 +10,10 @@ You need to add the script to your browser first. Afterwards, you will be able t
 4. Paste the script's source code and press `Compress JavaScript`.
 5. Copy the resulting compressed code.
 6. Open the bookmark manager of your browser and create a new bookmark in the bookmark bar:
-* Name: (Choose a name of your choice)
+* Name: (A name of your choice)
 * Address: `javascript:` (paste compressed code here)
+* Example how it should look like (if you scroll the address field back to the start)
+![example](https://i.imgur.com/BFv0RO8.png)
 7. Save the bookmark.
 
 ## Starting the script
